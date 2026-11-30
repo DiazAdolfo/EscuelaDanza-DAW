@@ -103,7 +103,7 @@ body {
   border: 0;
   border-radius: 8px;
   background: var(--color-acento);
-  color: #251b31;
+  color: #5314a0;
   font: inherit;
   font-weight: 700;
   text-decoration: none;
@@ -133,9 +133,9 @@ body {
 
 .tarjeta {
   padding: 25px;
-  border: 1px solid #eee5f5;
+  border: 1px solid #d8ad5e;
   border-radius: 14px;
-  background: white;
+  background: rgb(255, 216, 216);
 }
 
 .tarjeta h3 {
