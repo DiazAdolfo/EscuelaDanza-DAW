@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="EscuelaDanza DAW: clases de baile para todos los niveles.">
+  <title>EscuelaDanza DAW</title>
+  <link rel="stylesheet" href="css/estilos.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="cabecera">
+    <nav class="navegacion" aria-label="Navegación principal">
+      <a class="logo" href="#inicio">EscuelaDanza</a>
+      <div class="enlaces">
+        <a href="#clases">Clases</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-contenido">
+        <p class="etiqueta">Escuela de baile · Proyecto DAW</p>
+        <h1>Encuentra tu ritmo.</h1>
+        <p>Aprende, disfruta y comparte la pasión por el baile. Tenemos clases para todos los niveles.</p>
+        <a class="boton" href="#clases">Descubre nuestras clases</a>
+      </div>
+    </section>
+
+    <section class="seccion" id="clases">
+      <p class="etiqueta">Muévete a tu manera</p>
+      <h2>Nuestras clases</h2>
+      <div class="tarjetas">
+        <article class="tarjeta">
+          <h3>Salsa</h3>
+          <p>Trabaja el ritmo, la coordinación y los pasos básicos de la salsa.</p>
+          <span>Nivel inicial e intermedio</span>
+        </article>
+        <article class="tarjeta">
+          <h3>Hip hop</h3>
+          <p>Aprende coreografías y desarrolla tu estilo con música urbana.</p>
+          <span>Todos los niveles</span>
+        </article>
+        <article class="tarjeta">
+          <h3>Ballet</h3>
+          <p>Mejora la técnica, la postura y la expresión corporal.</p>
+          <span>Iniciación</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="seccion bloque-nosotros" id="nosotros">
+      <div>
+        <p class="etiqueta">Quiénes somos</p>
+        <h2>Un espacio para aprender y disfrutar</h2>
+      </div>
+      <p>En EscuelaDanza creemos que bailar es una forma de expresarse, conocer gente y ganar confianza. Nuestro equipo te acompaña paso a paso.</p>
+    </section>
+
+    <section class="seccion contacto" id="contacto">
+      <p class="etiqueta">¿Te animas?</p>
+      <h2>Solicita información</h2>
+      <form id="formulario-contacto">
+        <label for="nombre">Nombre</label>
+        <input id="nombre" name="nombre" type="text" placeholder="Tu nombre" required>
+
+        <label for="email">Correo electrónico</label>
+        <input id="email" name="email" type="email" placeholder="nombre@ejemplo.com" required>
+
+        <label for="clase">Clase que te interesa</label>
+        <select id="clase" name="clase" required>
+          <option value="">Selecciona una clase</option>
+          <option value="Salsa">Salsa</option>
+          <option value="Hip hop">Hip hop</option>
+          <option value="Ballet">Ballet</option>
+        </select>
+
+        <button class="boton" type="submit">Enviar solicitud</button>
+        <p id="mensaje-formulario" class="mensaje" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <p>&copy; <span id="anio"></span> EscuelaDanza DAW · Proyecto educativo</p>
+  </footer>
+</body>
+</html>
